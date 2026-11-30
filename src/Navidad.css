@@ -1,0 +1,81 @@
+body{
+    background-color: brown;
+    font-size: larger;
+    font-family: Berkshire Swash;
+} 
+
+h1,h2{
+    background-color: green;
+    color: rgb(255, 178, 10);
+    font-family: Berkshire Swash;
+}
+
+a{
+    color: yellow;
+    background-color: green;
+}
+.padre{
+    background-color: green;
+    padding: 2px;
+    display: grid;
+    grid-template-columns: 4fr 5fr;
+    grid-template-rows: 1fr 1fr 3fr 1fr;
+    grid-template-areas: "c1 c1"
+                        "c2 c2"
+                        "c3 c4"
+                        "c5 c5";
+}
+
+.c1,.c2,.c3,.c4,.c5{
+    margin: 10px;
+    padding: 2px;
+    border: 2px;
+    border-style: inset;
+    border-color: green;
+    background-color: gold;
+}
+
+.m1,.m2,.m3, .m4,.m5,.m6{
+    border: 2px solid;
+    border-color: green;
+    background-color: rgb(255, 0, 0);
+    margin: 10px;
+    padding: 14px;
+    
+    
+}
+
+.c1{
+    grid-area: c1;
+    
+}
+
+.c2{
+    grid-area: c2;
+    display: flex;
+    flex-direction:  center;
+}
+
+.c3{
+    grid-area: c3;
+
+}
+
+.c4{
+    grid-area: c4;
+}
+
+.c5{
+    grid-area: c5;
+}
+
+img{
+    width: 100px;
+    height: 150px;
+}
+.mi-acordeon{
+    --bs-accordion-btn-bg: green;
+    --bs-accordion-btn-color: #ffd900;
+    --bs-accordion-active-bg: green;
+    --bs-accordion-active-color: #e5ff00;
+}
